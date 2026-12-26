@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.oxreplay.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "ClientChunkManagerMixin",
+    "GameRendererMixin",
+    "CameraMixin",
+    "InGameHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

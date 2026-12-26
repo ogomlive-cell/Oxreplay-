@@ -1,0 +1,6 @@
+{
+  "name": "Oxreplay",
+  "description": "Cinematic Minecraft Java Edition 1.21.5 Fabric replay recording studio, Far Recording chunk visualizer, and downloadable Gradle mod project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "oxreplay",
+  "version": "${version}",
+  "name": "Oxreplay",
+  "description": "PojavLauncher-ready lightweight replay recording mod for Minecraft 1.21.5 Fabric with Far Recording chunk capture and MP4 export support.",
+  "authors": ["Oxreplay"],
+  "license": "Apache-2.0",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.oxreplay.OxreplayMod"],
+    "client": ["dev.oxreplay.OxreplayClient"]
+  },
+  "mixins": ["oxreplay.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "iris": "*",
+    "sodium": "*"
+  }
+}
